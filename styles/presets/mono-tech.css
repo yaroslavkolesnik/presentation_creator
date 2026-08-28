@@ -1,0 +1,58 @@
+/* mono-tech — engineering decks, RFCs, changelogs, API walkthroughs.
+   Light, cool, technical. Monospace does the accent work instead of colour.
+   IBM Plex Sans and IBM Plex Mono both carry full Cyrillic. */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg:           #f6f7f9;
+  --surface:      #ffffff;
+  --surface-alt:  #fafbfc;
+  --border:       #dfe3e8;
+  --ink:          #10151c;
+  --body:         #4a5461;
+  --label:        #8b95a1;
+  --muted:        #aab2bd;
+  --accent:       #0f766e;
+  --accent-2:     #0891b2;
+  --accent-soft:  rgba(15, 118, 110, 0.40);
+  --ok:           #15803d;
+  --warn:         #b45309;
+  --bad:          #be123c;
+  --code-bg:      #10151c;
+  --code-ink:     #dfe3e8;
+  --font-head:    'IBM Plex Sans', system-ui, sans-serif;
+  --font-body:    'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono:    'IBM Plex Mono', ui-monospace, monospace;
+  --w-head:       600;
+  --w-body:       400;
+
+  /* motion: read by assemble.mjs, inert to the browser */
+  --deck-transition: none;
+}
+
+/* Deliberately a plain surface. An earlier draft tiled a hairline grid here;
+   it was pure decoration behind text, and it made this preset read as a
+   washed-out light-blueprint. The grid belongs to that preset, where the
+   blueprint reading is the point. Here the monospace does the work. */
+section { background-color: var(--bg); }
+
+h1, h2 { letter-spacing: -0.02em; }
+h3     { font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.14em; }
+
+.label, .tag { font-family: var(--font-mono); }
+.metric      { font-family: var(--font-mono); font-weight: 500; }
+
+section.lead {
+  color: #dfe3e8;
+  background-color: #10151c;
+  background-image:
+    radial-gradient(ellipse 58% 50% at 50% 6%, rgba(13, 148, 136, 0.24), transparent 66%);
+}
+
+section.lead h1     { color: #ffffff; }
+section.lead h2     { color: #aab2bd; }
+section.lead h3     { color: #2dd4bf; }
+section.lead p      { color: #c3cad3; }
+section.lead strong { color: #2dd4bf; }
+section.lead::after { color: #4a5461; }

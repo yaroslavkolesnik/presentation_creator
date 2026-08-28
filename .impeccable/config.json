@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "D:\\Agent_presentation\\styles\\base.css"
+        ],
+        "createdAt": "2026-08-28T13:14:13.927Z",
+        "reason": "Claude: L147 is blockquote{border-left:4px solid var(--accent)}, not a card side-tab. Conventional pull-quote rule (Markdown/GitHub/Marp default theme); presets deliberately tune it (editorial.css sets border-left-width:3px + italic). base.css has no .card side borders."
+      }
+    ]
+  }
+}

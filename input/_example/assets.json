@@ -1,0 +1,20 @@
+{
+  "generated": "2026-08-27T11:49:41.347Z",
+  "dir": "D:/Agent_presentation/input/_example/images",
+  "images": [
+    {
+      "file": "cohort-timeline.png",
+      "w": 6556,
+      "h": 1190,
+      "aspect": 5.51,
+      "orientation": "landscape",
+      "kb": 355,
+      "alpha": true,
+      "fingerprint": "363430:1787831381110",
+      "description": "Часова вісь когорти: D0 клік (cohort_date) → D1 інстал → D3 депозит, далі бар'єр дозрілості (вік ≥ вікно атрибуції) і зона навчання з мітками pROI D7 та pLTV D30. Пунктир повертає дохід у когорту D0. Дві рамки-зони: інференс зліва, навчання справа.",
+      "kind": "diagram",
+      "suggested": "full-width band under the heading — 5.5:1 is too wide for a bg split; use ![w:1140](./assets/cohort-timeline.png) on a slide with a heading and one caption line",
+      "notes": "Transparent background, so it sits on any preset ground without a white box."
+    }
+  ]
+}

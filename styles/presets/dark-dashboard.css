@@ -1,0 +1,41 @@
+/* dark-dashboard — data, metrics, dashboards.
+   Origin: marp-slides/SKILL.md default theme.
+   Fonts swapped for Cyrillic-capable equivalents of the same character:
+   Outfit 800 -> Manrope 800 (geometric grotesk). Raleway kept, it has Cyrillic. */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Raleway:wght@200;300;400;600&family=JetBrains+Mono:wght@400&display=swap');
+
+:root {
+  --bg:           #000000;
+  --surface:      #0b0b0b;
+  --surface-alt:  #060606;
+  --border:       #1a1a1a;
+  --ink:          #ffffff;
+  --body:         #9a9a9a;
+  --label:        #666666;
+  --muted:        #4a4a4a;
+  --accent:       #ff6b1a;
+  --accent-2:     #ff8c4a;
+  --accent-soft:  rgba(255, 107, 26, 0.42);
+  --ok:           #22c55e;
+  --warn:         #f5a623;
+  --bad:          #ef4444;
+  --code-bg:      #0b0b0b;
+  --code-ink:     #d4d4d4;
+  --font-head:    'Manrope', system-ui, sans-serif;
+  --font-body:    'Raleway', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+  --w-head:       800;
+  --w-body:       200;
+
+  /* motion: read by assemble.mjs, inert to the browser */
+  --deck-transition: wipe;
+}
+
+section { background: var(--bg); }
+
+section.lead {
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(255, 107, 26, 0.16), transparent 65%),
+    var(--bg);
+}

@@ -1,0 +1,59 @@
+/* editorial — story-led decks, product narratives, long-form.
+   Warm paper ground, serif display headings, generous leading.
+   Playfair Display and Lora both carry full Cyrillic. */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Lora:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap');
+
+:root {
+  --bg:           #faf7f2;
+  --surface:      #f2ece3;
+  --surface-alt:  #f7f3ec;
+  --border:       #e0d7c9;
+  --ink:          #1c1917;
+  --body:         #57534e;
+  --label:        #8a8279;
+  --muted:        #b8b1a8;
+  --accent:       #a8471f;
+  --accent-2:     #c2703f;
+  --accent-soft:  rgba(168, 71, 31, 0.38);
+  --ok:           #4d7c0f;
+  --warn:         #b45309;
+  --bad:          #b91c1c;
+  --code-bg:      #292524;
+  --code-ink:     #e7e5e4;
+  --font-head:    'Playfair Display', Georgia, serif;
+  --font-body:    'Lora', Georgia, serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+  --w-head:       700;
+  --w-body:       400;
+
+  /* motion: read by assemble.mjs, inert to the browser */
+  --deck-transition: fade;
+}
+
+section {
+  line-height: 1.62;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 50% 45% at 88% 8%, rgba(168, 71, 31, 0.07), transparent 62%),
+    radial-gradient(ellipse 46% 40% at 6% 94%, rgba(120, 113, 108, 0.08), transparent 62%);
+}
+
+h3 { font-family: var(--font-body); font-weight: 600; letter-spacing: 0.22em; }
+
+blockquote { border-left-width: 3px; font-style: italic; }
+
+section.lead {
+  color: #e7e5e4;
+  background-color: #1c1917;
+  background-image:
+    radial-gradient(ellipse 58% 48% at 22% 14%, rgba(168, 71, 31, 0.28), transparent 62%),
+    radial-gradient(ellipse 52% 44% at 84% 86%, rgba(194, 112, 63, 0.20), transparent 62%);
+}
+
+section.lead h1     { color: #faf7f2; }
+section.lead h2     { color: #d6d3d1; }
+section.lead h3     { color: #c2703f; }
+section.lead p      { color: #d6d3d1; }
+section.lead strong { color: #e8a87c; }
+section.lead::after { color: #57534e; }

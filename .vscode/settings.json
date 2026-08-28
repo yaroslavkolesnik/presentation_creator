@@ -1,0 +1,11 @@
+{
+  // Обидва потрібні розширенню "Marp for VS Code".
+  // enableHtml — колоди використовують <div class="cols">, картки й SVG;
+  //              без нього вони покажуться як звичайний текст.
+  // allowLocalFiles — без нього картинки з ./assets/ не завантажаться.
+  "markdown.marp.enableHtml": true,
+  "markdown.marp.allowLocalFiles": true,
+
+  // Стиль прев'ю не впливає на експорт, але з ним зручніше гортати.
+  "markdown.marp.breaks": "on"
+}

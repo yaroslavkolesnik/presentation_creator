@@ -1,0 +1,13 @@
+node_modules/
+output/
+styles/gallery/*.html
+input/assets.json
+*.log
+presentation/pitch.html
+presentation/render/
+
+# examples/ навмисно НЕ тут: це планка якості, з якої вчиться агент,
+# а не сміття збірки. Колоди переїжджають туди з output/ вручну.
+
+# Особисті нотатки для цього репозиторію, не для команди.
+CLAUDE.local.md
